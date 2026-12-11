@@ -55,7 +55,7 @@ export function ConnectedHealthRow({ source, scope, readSleep, saveSleep }: {
     </View>
     {available ? (
       <Pressable accessibilityRole="button" disabled={busy} onPress={() => void connect()} style={({ pressed }) => [styles.button, (pressed || busy) && styles.pressed]}>
-        {busy ? <ActivityIndicator color={colors.accent} /> : <Text style={styles.buttonText}>Connect</Text>}
+        {busy ? <ActivityIndicator color={colors.accent} /> : <Text style={styles.buttonText}>Continue</Text>}
       </Pressable>
     ) : null}
   </View>;
